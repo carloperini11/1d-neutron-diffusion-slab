@@ -1,17 +1,17 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
-# 1-group homogenized core parameters
-L = 120.0         # Slab width [cm]
-D = 1.25          # Diffusion coefficient [cm]
-Sa = 0.085        # Absorption cross section [1/cm]
-nuSf = 0.092      # Nu-fission cross section [1/cm]
+# 1-group core parameters
+L = 120.0 # Width [cm]
+D = 1.25 # Diffusion coefficient [cm]
+Sa = 0.085 # Absorption cross section [cm^-1]
+nuSf = 0.092 # Nu-fission cross section [cm^-1]
 
 N = 100
 x = np.linspace(0.0, L, N)
 dx = x[1] - x[0]
 
-# Finite-difference matrix for -D * d2(phi)/dx2 + Sa * phi = (1/k) * nuSf * phi
+# Finite-difference matrix
 A = np.zeros((N, N))
 for i in range(1, N - 1):
     A[i, i - 1] = -D / dx**2
