@@ -1,8 +1,6 @@
 # 1D One-Group Neutron Diffusion (Slab)
 
-Basic finite-difference power-iteration solver for the steady-state 1D one-group neutron diffusion equation in a homogeneous slab.
-
-Compares the numerical fundamental eigenvalue (`k_eff`) and normalized flux distribution against the analytical cosine/sine solution.
+2D PWR fuel pin-cell eigenvalue calculation in OpenMC, sweeping square lattice pitch at fixed UO2 and Zircaloy radiuses to map k_inf across under and over-moderated Vm/Vf regimes.
 
 ![Neutron Flux Profile](flux_profile.png)
 
