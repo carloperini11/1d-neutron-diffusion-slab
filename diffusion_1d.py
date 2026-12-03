@@ -22,7 +22,7 @@ for i in range(1, N-1):
 A[0, 0]=1.0
 A[-1, -1]=1.0
 
-# power iteration
+# Power iteration
 phi=np.ones(N)
 phi[0]=phi[-1]=0.0
 k_eff=1.0
@@ -46,9 +46,11 @@ for _ in range(2000):
 k_exact=nuSf/(Sa+D*(np.pi/L)**2)
 phi_exact=np.sin(np.pi*x/L)
 
+# Results
 print(f"k_eff (analytical): {k_exact:.5f}")
 print(f"k_eff (numerical):  {k_eff:.5f}")
 
+# Graph plot
 plt.figure(figsize=(7, 4.5))
 plt.plot(x, phi_exact, 'k-', linewidth=1.8, label=f'Analytical sin(pi*x/L) (k={k_exact:.4f})')
 plt.plot(x, phi, 'ro', markersize=3.5, markevery=3, label=f'1D Finite Diff. (k={k_eff:.4f})')
