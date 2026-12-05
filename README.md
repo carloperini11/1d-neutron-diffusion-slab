@@ -1,7 +1,6 @@
 # 1D One-Group Neutron Diffusion (Slab)
 
-2D PWR fuel pin-cell eigenvalue calculation in OpenMC, sweeping square lattice pitch at fixed UO2 and Zircaloy radiuses to map k_inf across under and over-moderated Vm/Vf regimes.
-
+One-group neutron diffusion in a bare homogeneous slab, solved with finite differences and power iteration and benchmarked against the analytical fundamental mode.
 
 ![Neutron Flux Profile](flux_profile.png)
 
